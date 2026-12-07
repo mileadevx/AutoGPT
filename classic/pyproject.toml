@@ -53,7 +53,7 @@ tiktoken = ">=0.7.0,<1.0.0"
 fastapi = "^0.109.1"
 hypercorn = "^0.14.4"
 uvicorn = { extras = ["standard"], version = ">=0.23.2,<1" }
-python-multipart = "^0.0.7"
+python-multipart = ">=0.0.7,<0.0.32"
 
 # Data processing
 charset-normalizer = "^3.1.0"
