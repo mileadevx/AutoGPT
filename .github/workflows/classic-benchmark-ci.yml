@@ -33,7 +33,7 @@ env:
 
 jobs:
   benchmark-tests:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     timeout-minutes: 30
     defaults:
       run:
@@ -121,7 +121,7 @@ jobs:
 
   # Run regression tests on maintain challenges
   regression-tests:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     timeout-minutes: 45
     if: github.ref == 'refs/heads/master' || github.ref == 'refs/heads/dev'
     defaults:
