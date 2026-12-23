@@ -21,7 +21,7 @@ jobs:
   migrate:
     environment: develop
     name: Run migrations for AutoGPT Platform
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
 
     steps:
       - name: Checkout code
@@ -49,7 +49,7 @@ jobs:
 
   trigger:
     needs: migrate
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     steps:
       - name: Trigger deploy workflow
         uses: peter-evans/repository-dispatch@v4

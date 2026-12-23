@@ -19,7 +19,7 @@ jobs:
   dependabot-review:
     # Only run on Dependabot PRs
     if: github.actor == 'dependabot[bot]'
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     timeout-minutes: 30
 
     permissions:

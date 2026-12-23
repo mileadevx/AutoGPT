@@ -7,7 +7,7 @@ on:
 jobs:
   status-check:
     name: Check PR Status
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     steps:
       # - name: Wait some time for all actions to start
       #   run: sleep 30
